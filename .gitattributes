@@ -1,0 +1,4 @@
+# Исходники картинок и сами PNG — не язык проекта, а оформление профиля.
+design/** linguist-detectable=false
+assets/** linguist-detectable=false
+*.png linguist-documentation=true
