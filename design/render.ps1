@@ -17,8 +17,8 @@ New-Item -ItemType Directory -Force -Path $assets | Out-Null
 
 $shots = @(
   @{ page = 'hero.html';         name = 'hero';         w = 1200; h = 380 },
-  @{ page = 'card-globcve.html'; name = 'card-globcve'; w = 1200; h = 344 },
-  @{ page = 'card-watcher.html'; name = 'card-watcher'; w = 1200; h = 344 }
+  @{ page = 'card-globcve.html'; name = 'card-globcve'; w = 1200; h = 360 },
+  @{ page = 'card-watcher.html'; name = 'card-watcher'; w = 1200; h = 360 }
 )
 
 foreach ($shot in $shots) {
