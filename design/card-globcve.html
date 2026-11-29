@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.dataset.theme = location.hash.includes('light') ? 'light' : 'dark';</script>
+<link rel="stylesheet" href="base.css">
+<style>
+  :root[data-theme="dark"] .card { --accent: #22d3ee; }
+  :root[data-theme="light"] .card { --accent: #0e7490; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bar"></div>
+  <div class="card-body">
+    <div>
+      <div class="eyebrow mono">01 · recon · приватный репозиторий</div>
+      <h2>Glob.CVE</h2>
+      <p class="sub">AI Security Recon: по домену или IP собирает картину инфраструктуры и объясняет, где она ломается.</p>
+      <ul>
+        <li><b>DNS, поддомены через Certificate Transparency, reverse IP, ASN</b></li>
+        <li>открытые порты с баннер-граббингом, состояние TLS, subdomain takeover</li>
+        <li>tech debt по зависимостям и отчёт с AI-разбором рисков</li>
+      </ul>
+    </div>
+    <div class="stack mono">
+      <span class="key">Python</span><span>FastAPI</span><span>JS</span><span>Prometheus</span><span>Docker</span>
+    </div>
+  </div>
+  <div class="rule"></div>
+</div>
+</body>
+</html>

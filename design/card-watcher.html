@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.dataset.theme = location.hash.includes('light') ? 'light' : 'dark';</script>
+<link rel="stylesheet" href="base.css">
+<style>
+  :root[data-theme="dark"] .card { --accent: #fbbf24; }
+  :root[data-theme="light"] .card { --accent: #b45309; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bar"></div>
+  <div class="card-body">
+    <div>
+      <div class="eyebrow mono">02 · automation · приватный репозиторий</div>
+      <h2>Сторож записи к врачу</h2>
+      <p class="sub">Госуслуги: ловит свободный талон и уведомляет раньше, чем он снова исчезнет.</p>
+      <ul>
+        <li><b>направления, специальности, медорганизации</b> — все три вкладки записи</li>
+        <li>Windows-тост и звук, Telegram через прокси, e-mail</li>
+        <li>один exe без Node.js; вход в браузере — пароли не хранятся</li>
+      </ul>
+    </div>
+    <div class="stack mono">
+      <span class="key">Node.js</span><span>Playwright</span><span>esbuild</span><span>Windows</span>
+    </div>
+  </div>
+  <div class="rule"></div>
+</div>
+</body>
+</html>

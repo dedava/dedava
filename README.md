@@ -1,34 +1,41 @@
-# dedava 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
+  <img alt="dedava — OSINT, безопасность, автоматизация" src="assets/hero-light.png" width="100%">
+</picture>
 
-Пишу инструменты, которые решают одну задачу и работают локально: разведка и безопасность, автоматизация рутины, десктоп-утилиты без облаков и лишних аккаунтов. Люблю, когда установка — это один `exe` или `pip install -r requirements.txt`.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)](https://playwright.dev/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+Инструменты, которые закрывают одну задачу целиком: разведка по домену, автоматизация сайтов без API, десктоп-утилиты одним файлом. Всё работает локально — без облаков, подписок и лишних аккаунтов.
 
 ## Проекты
 
-<sub>`glob.cve` и `gos_kvrachu` живут в приватных репозиториях — ниже то, что они умеют.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-globcve-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-globcve-light.png">
+  <img alt="Glob.CVE — AI Security Recon: DNS, поддомены, reverse IP, ASN, порты и TLS, subdomain takeover, tech debt и AI-разбор рисков" src="assets/card-globcve-light.png" width="100%">
+</picture>
 
-### 🔍 Glob.CVE — AI Security Recon
-По домену или IP собирает картину инфраструктуры: DNS-записи, поддомены через Certificate Transparency, reverse IP, ASN, открытые порты с баннер-граббингом, состояние TLS, уязвимые CNAME (subdomain takeover), tech debt по зависимостям — и складывает это в отчёт с AI-разбором рисков. Шесть дизайн-скинов интерфейса, экспорт в JSON/PDF, Prometheus-метрики и circuit breaker под капотом.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-watcher-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-watcher-light.png">
+  <img alt="Сторож записи к врачу — Playwright-бот для Госуслуг: ищет свободные талоны и уведомляет в Windows, Telegram и на почту" src="assets/card-watcher-light.png" width="100%">
+</picture>
 
-`Python` · `FastAPI` · `vanilla JS` · `Prometheus` · `Docker`
+## Принципы
 
-### 🩺 Сторож записи к врачу
-Следит за появлением свободных талонов в «Записи к врачу» на Госуслугах — по направлению, специальности или медорганизации — и сразу уведомляет: всплывающее окно Windows, Telegram через прокси, почта. Ничего не записывает сам, только сообщает, пока талон ещё свободен. Панель управления в браузере, вход в отдельном профиле браузера, сборка в один `exe` без установки Node.js.
+- **Локально по умолчанию.** Данные не уезжают на чужой сервер: внешние сервисы подключаются только там, где без них не обойтись.
+- **Запуск в один шаг.** `exe`, виртуальное окружение или контейнер — и всё работает; конфиг лежит рядом с программой.
+- **Инструмент сообщает, а не решает за вас.** Уведомление приходит вовремя, финальный клик остаётся человеку.
 
-`Node.js` · `Playwright` · `esbuild` · `Windows`
+## Стек
 
-## Чем ещё занимаюсь
-
-- **OSINT и анализ инфраструктуры** — пассивная разведка, цифровой след, оценка поверхности атаки.
-- **Автоматизация сайтов** — Playwright там, где нет API: мониторинг, разбор данных, уведомления.
-- **Локальные приложения** — минимум зависимостей, понятный запуск, конфиг рядом с бинарником.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0f172a)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)](https://playwright.dev/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)](https://github.com/features/actions)
 
 ---
 
-<sub>Идеи, вопросы и запросы на доступ к приватным репозиториям — через issues этого репозитория.</sub>
+<sub>Репозитории проектов приватные — доступ по запросу через <a href="../../issues">issues</a>. Шапка и карточки отрендерены из HTML/CSS в PNG, исходники — в <a href="design/"><code>design/</code></a>; они пересобираются одной командой в <a href="design/render.ps1"><code>render.ps1</code></a>.</sub>
